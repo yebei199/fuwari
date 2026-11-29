@@ -40,7 +40,7 @@ const adapter = cloudflare(
 
 // https://astro.build/config
 export default defineConfig({
-	site: "https://fuwari.vercel.app/",
+	site: "https://blog.cryptorust.uk/",
 	base: "/",
 	trailingSlash: "always",
 	session: {
